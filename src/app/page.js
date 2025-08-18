@@ -23,20 +23,20 @@ export default function Home() {
         </div>
 
 
-        <div className="absolute inset-0 flex items-center">
-          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
-            <div className="max-w-2xl text-white">
-              <h1 className="font-extrabold tracking-tight text-4xl sm:text-6xl leading-tight">
+        <div className="absolute inset-0 flex  justify-center items-center">
+          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 flex  justify-center items-center">
+            <div className="max-w-2xl text-white ">
+              <h1 className="font-extrabold tracking-tight text-4xl sm:text-6xl leading-tight text-center">
                 A Taste of Home in
                 <span className="block">Every Bite</span>
               </h1>
 
-              <div className="mt-6">
+              <div className="mt-6 flex  justify-center items-center">
                 <Link
                   href="/menu"
                   className="inline-flex items-center justify-center rounded-full
                   bg-amber-400 px-6 py-3 font-semibold uppercase tracking-wide
-                  text-[#24336f] shadow-sm hover:bg-amber-300
+                  text-white shadow-sm hover:bg-amber-300
                   focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400/70"
                 >
                   Explore our menu
